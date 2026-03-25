@@ -163,7 +163,4 @@ Application disponible sur [http://localhost:8000](http://localhost:8000)
 
 ---
 
-## 📄 Licence
 
-Ce projet est sous licence [MIT](https://opensource.org/licenses/MIT).
-# gestion_clients
